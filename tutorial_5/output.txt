@@ -1,0 +1,21 @@
+$ java Main
+Brand : LG
+Power ON
+Washing clothes...
+Power OFF
+
+Brand : Panasonic
+Power ON
+Store food & beverages...
+Power OFF
+
+Brand : Sharp
+Power ON
+Heating food for 90 seconds...
+Power OFF
+
+Brand : Daikin
+Power ON
+Cooling room to 24 degrees C...
+Power OFF
+

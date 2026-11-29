@@ -1,0 +1,15 @@
+$ java Main   (input: 3 tasks)
+===== ADD TASKS =====
+Enter Task 1: Enter Task 2: Enter Task 3: 
+===== TASK LIST =====
+1. revise OOP notes
+2. push tutorials to GitHub
+3. submit Assignment 1
+
+Tasks saved successfully.
+
+===== TASKS LOADED FROM FILE =====
+revise OOP notes
+push tutorials to GitHub
+submit Assignment 1
+

@@ -1,0 +1,12 @@
+$ java HelloWorld
+Hello, World!
+Welcome to Object Oriented Programming with Java.
+
+$ java StudentGrade   (input: Islam Kamrul, 78, 82, 71)
+Student name      : Assignment mark   : Quiz mark         : Final exam mark   : 
+----- RESULT -----
+Name    : Islam Kamrul
+Average : 77.00
+Grade   : B+
+Status  : PASS
+

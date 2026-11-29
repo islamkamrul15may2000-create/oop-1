@@ -1,0 +1,3 @@
+revise OOP notes
+push tutorials to GitHub
+submit Assignment 1

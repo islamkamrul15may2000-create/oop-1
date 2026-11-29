@@ -1,0 +1,35 @@
+WEEK 5 - ENCAPSULATION: STUDENT INFORMATION SYSTEM
+Islam Kamrul (202509010044)
+---------------------------------------------------
+
+Q2.1  Why are the variables declared as private?
+
+      A private variable can only be used inside its own class. Declaring
+      studentID, name, cgpa and programme as private hides the student's data
+      from every other class. The only way in is through the methods that the
+      Student class chooses to make public. This is encapsulation: the data
+      and the code that controls it are kept together, and the data is
+      protected from outside interference.
+
+Q2.2  What happens if the variables are declared public?
+
+      Any class could then write, for example,
+            s1.cgpa = 5.20;
+            s1.studentID = null;
+      and the Student class could not stop it. Impossible or empty values
+      would be stored, which breaks the rule in the scenario that "students
+      should NOT be able to change the variables directly". It also makes the
+      code harder to maintain: if the variable is renamed later, every class
+      that used it directly breaks.
+
+Q2.3  Why do we use getters and setters?
+
+      Getters return the value of a private variable (read access) and
+      setters change it (write access), but always under the class's control.
+      In my code, setCGPA() checks that the CGPA is between 0.00 and 4.00 and
+      rejects 5.20, which is demonstrated in Main.java. Without a setter, that
+      check could not be enforced. A field can also be made read-only by
+      providing only a getter.
+
+Q3    Additional variable: programme (String), with setProgramme() and
+      getProgramme(). Output: "Programme  : BIT".

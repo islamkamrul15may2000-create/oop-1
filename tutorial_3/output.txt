@@ -1,0 +1,9 @@
+$ java Main
+Student ID : CU12345
+Name       : Ali
+CGPA       : 3.75
+Programme  : BIT
+
+Invalid CGPA: 5.2 (must be 0.00 - 4.00)
+CGPA after invalid update : 3.75
+

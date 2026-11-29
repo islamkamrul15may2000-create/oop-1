@@ -1,0 +1,7 @@
+$ java Main
+Name: Islam
+Age: 19
+GPA: 3.52
+Islam is studying.
+Islam is taking an exam.
+

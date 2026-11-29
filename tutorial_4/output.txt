@@ -1,0 +1,10 @@
+$ java Main
+Employee ID : L100
+Name        : Dr Ahmad
+Subject     : Java Programming
+Department  : Faculty of Information Technology
+
+(Non-teaching employee)
+Employee ID : E200
+Name        : Puan Aisyah
+
